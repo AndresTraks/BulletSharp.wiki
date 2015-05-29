@@ -14,7 +14,7 @@
  * bullet3/msvc/2012 for "Visual Studio 11 2012"
  * bullet3/msvc/2013 for "Visual Studio 12 2013"
 
- Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option.
+ Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear the options: BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, BUILD_OPENGL_DEMOS.
 
  If you want to use double precision, select USE_DOUBLE_PRECISION in CMake, then go to BulletSharp/src/Stdaxh.h and uncomment the following line:
 
