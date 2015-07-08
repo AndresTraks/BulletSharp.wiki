@@ -1,6 +1,6 @@
 There are different ways to run the Bullet physics library in .NET depending on your requirements.
 
- | BulletSharp (C++/CLI) | BulletSharp (P/invoke) | Bullet-XNA
+ | [BulletSharp (C++/CLI)](https://github.com/AndresTraks/BulletSharp) | [BulletSharp (P/invoke)](https://github.com/AndresTraks/BulletSharpPInvoke) | [Bullet-XNA](https://github.com/xexuxjy/bullet-xna)
 --- | --- | --- | ---
 Windows | **Yes** | **Yes** | **Yes**
 Linux/Unix | No | **Yes** | **Yes**
