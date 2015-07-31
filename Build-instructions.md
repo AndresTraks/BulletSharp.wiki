@@ -1,6 +1,6 @@
 # Prerequisites
  * CMake
- * Microsoft Visual C++ 2008-2013 (latest recommended)
+ * Microsoft Visual C++ 2008-2015 (latest recommended)
 
 # Instructions
 
@@ -13,6 +13,7 @@
  * bullet3/msvc/2010 for "Visual Studio 10 2010"
  * bullet3/msvc/2012 for "Visual Studio 11 2012"
  * bullet3/msvc/2013 for "Visual Studio 12 2013"
+ * bullet3/msvc/2015 for "Visual Studio 12 2015"
 
  Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear the options: BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, BUILD_OPENGL3_DEMOS.
 
@@ -22,7 +23,7 @@
 
 3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **MinSizeRel** configuration.
 
-4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. Build the solution.
+4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. You may need to adjust library paths in project proerties -> Configuration Properties -> C/C++ -> Resolve #using References. Build the solution.
 
 
 See also build instructions for OpenTK and SharpDX with screenshots by savageri: 
