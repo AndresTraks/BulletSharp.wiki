@@ -24,7 +24,7 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
 
 3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **MinSizeRel** configuration.
 
-4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. You may need to adjust library paths in project proerties -> Configuration Properties -> C/C++ -> Resolve #using References. Build the solution.
+4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. You may need to adjust library paths in project properties -> Configuration Properties -> C/C++ -> Resolve #using References. Build the solution.
 
 
 See also build instructions for OpenTK and SharpDX with screenshots by savageri: 
