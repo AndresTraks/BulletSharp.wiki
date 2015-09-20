@@ -8,3 +8,4 @@ Xbox | No | No | **Yes**
 Windows Phone | No | No | **Yes**
 Fast native code | **Yes** | **Yes** | No
 Single DLL file | **Yes** | No | **Yes**
+Double precision support | **Yes** | No | No
