@@ -1,6 +1,6 @@
 # Prerequisites
  * CMake
- * Microsoft Visual C++ 2010-2017
+ * Microsoft Visual C++ 2015-2017
 
 Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs.msdn.com/b/vcblog/archive/2015/07/24/setup-changes-in-visual-studio-2015-affecting-c-developers.aspx) by default.
 
@@ -11,9 +11,6 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
  * git clone **https://github.com/AndresTraks/BulletSharp**
 
 2. Generate Bullet solution files with CMake-gui. Set the build directory to:
- * bullet3/msvc/2010 for "Visual Studio 10 2010"
- * bullet3/msvc/2012 for "Visual Studio 11 2012"
- * bullet3/msvc/2013 for "Visual Studio 12 2013"
  * bullet3/msvc/2015 for "Visual Studio 14 2015"
  * bullet3/msvc/2017 for "Visual Studio 15 2017"
 
