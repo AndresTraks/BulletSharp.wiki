@@ -1,6 +1,6 @@
 # Prerequisites
  * CMake
- * Microsoft Visual C++ 2010-2015
+ * Microsoft Visual C++ 2010-2017
 
 Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs.msdn.com/b/vcblog/archive/2015/07/24/setup-changes-in-visual-studio-2015-affecting-c-developers.aspx) by default.
 
@@ -14,15 +14,16 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
  * bullet3/msvc/2010 for "Visual Studio 10 2010"
  * bullet3/msvc/2012 for "Visual Studio 11 2012"
  * bullet3/msvc/2013 for "Visual Studio 12 2013"
- * bullet3/msvc/2015 for "Visual Studio 12 2015"
+ * bullet3/msvc/2015 for "Visual Studio 14 2015"
+ * bullet3/msvc/2017 for "Visual Studio 15 2017"
 
- Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear the options: BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, BUILD_OPENGL3_DEMOS.
+ Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear the options: BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, BUILD_OPENGL3_DEMOS, BUILD_BULLET3 and BUILD_CLSOCKET.
 
  If you want to use double precision, select USE_DOUBLE_PRECISION in CMake, then go to BulletSharp/src/Stdaxh.h and uncomment the following line:
 
       //#define BT_USE_DOUBLE_PRECISION
 
-3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **MinSizeRel** configuration.
+3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **Release** configuration.
 
 4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. You may need to adjust library paths in project properties -> Configuration Properties -> C/C++ -> Resolve #using References. Build the solution.
 
