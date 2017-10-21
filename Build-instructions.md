@@ -14,13 +14,15 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
  * bullet3/msvc/2015 for "Visual Studio 14 2015"
  * bullet3/msvc/2017 for "Visual Studio 15 2017"
 
- Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear the options: BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, BUILD_OPENGL3_DEMOS, BUILD_BULLET3 and BUILD_CLSOCKET.
+ Set the **USE_MSVC_RUNTIME_LIBRARY_DLL** option. You can clear all BUILD_X options like BUILD_BULLET2_DEMOS, BUILD_CPU_DEMOS, etc., except **BUILD_EXTRAS**.
 
- If you want to use double precision, select USE_DOUBLE_PRECISION in CMake, then go to BulletSharp/src/Stdaxh.h and uncomment the following line:
+3. Optional: to use double precision, select **USE_DOUBLE_PRECISION** in CMake, then go to BulletSharp/src/Stdaxh.h and uncomment the following line:
 
       //#define BT_USE_DOUBLE_PRECISION
 
-3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **Release** configuration.
+4. Optional: to enable multi-threading, select **BULLET2_USE_THREAD_LOCKS**, press "Configure" and then select one or more of **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_PPL_MULTITHREADING** and **BULLET2_USE_TBB_MULTITHREADING**. MSVC supports OpenMP and PPL out-of-the-box.
+
+5. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **Release** configuration.
 
 4. Open **BulletSharp/BulletSharp.sln** (or BulletSharp/(vs20xx/)BulletSharp.sln) and select the build configuration for your graphics framework. BulletSharp will use the Vector and Matrix classes from it. If the framework is not listed or you do not need one, then select the Generic configuration, which includes its own Vector/Matrix classes. You may need to adjust library paths in project properties -> Configuration Properties -> C/C++ -> Resolve #using References. Build the solution.
 
@@ -30,12 +32,3 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
 The process is the same, except:
  * for Bullet, select the "Visual Studio xx Win64" generator in CMake,
  * for BulletSharp, select the x64 solution platform in Configuration Manager.
-
-
-# Errors
-
-Compiling BulletSharp sometimes gives the following error:<br>
-
-    error LNK2038: mismatch detected for 'RuntimeLibrary': value 'MT_StaticRelease' doesn't match value 'MD_DynamicRelease' in AssemblyInfo.obj
-
-CMake sometimes fails to apply the USE_MSVC_RUNTIME_LIBRARY_DLL setting for bullet even if the option is set in CMake-gui. This results in a runtime library mismatch. To fix the error, open the CMake-gui settings for bullet again and make sure that USE_MSVC_RUNTIME_LIBRARY_DLL is checked. Then compile everything again.
