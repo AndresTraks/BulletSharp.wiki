@@ -9,6 +9,6 @@ There are different ways to run the Bullet physics library in .NET depending on 
 | Windows Phone | No | No | **Yes** |
 | Fast native code | **Yes** | **Yes** | No |
 | Single DLL file | **Yes** | No | **Yes** |
-| Double precision support | **Yes** | No | No |
+| Double precision support | **Yes** | [Yes](https://github.com/AndresTraks/BulletSharpPInvoke/commits/double-precision) | No |
 
 \* Binaries not maintained.
