@@ -20,7 +20,7 @@ Note that C++ build tools aren't installed for [Visual Studio 2015](http://blogs
 
       //#define BT_USE_DOUBLE_PRECISION
 
-2b. Optional: to enable multi-threading, select **BULLET2_USE_THREAD_LOCKS**, press "Configure" and then select one or more of **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_PPL_MULTITHREADING** and **BULLET2_USE_TBB_MULTITHREADING**. MSVC supports OpenMP and PPL out-of-the-box.
+2b. Optional: to enable multi-threading, select **BULLET2_MULTITHREADING**, press "Configure" and then select one or more of **BULLET2_USE_OPEN_MP_MULTITHREADING**, **BULLET2_USE_PPL_MULTITHREADING** and **BULLET2_USE_TBB_MULTITHREADING**. MSVC supports OpenMP and PPL out-of-the-box.
 
 3. Open **bullet3/msvc/20xx/BULLET_PHYSICS.sln** and build the **Release** configuration.
 
